@@ -23,7 +23,7 @@ and services as "Ecole Directe" and "Moodle" or "Zimbra".
 En vertu des lois Européenne, nous nous enguagons à ne pas interférer avec vos données privées sous peine de poursuite juridique que cela soit :
 * au sein de l'Union Européenne
 * ou bien en dehors de celle-ci
-C'est pour cette raison que nous suivons les lois suivantes :
+<br>C'est pour cette raison que nous suivons les lois suivantes :
 * DSA : 
 
 De plus, tout information incluant les images, les logo ou bien le site en lui-même est sous licence Creative Commons.
