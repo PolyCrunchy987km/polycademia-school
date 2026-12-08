@@ -25,3 +25,6 @@ En vertu des lois Européenne, nous nous enguagons à ne pas interférer avec vo
 * ou bien en dehors de celle-ci
 C'est pour cette raison que nous suivons les lois suivantes :
 * DSA : 
+
+De plus, tout information incluant les images, les logo ou bien le site en lui-même est sous licence Creative Commons.
+Pour plus d'informations concernant les licences Creative Commons, voici le lien pour voir le pdf : https://creativecommons.org/wp-content/uploads/2025/03/CC-Licenses-Flyer-for-UNESCO-Print.pdf
